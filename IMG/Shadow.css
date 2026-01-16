@@ -1,0 +1,10 @@
+h1{
+    text-shadow: 2px 2px 2px  red, 2px 2px 2px  rgb(53, 46, 46);
+}
+.box{
+    /* interviwe Question : how can we add  border using shadow : ans is below*/
+    /* border: 1px solid red; */
+    width: 200px;
+    height: 100px;
+    box-shadow: -2px 2px 2px 5px rgb(59, 14, 14) ,2px -2px 2px 5px rgb(18, 20, 18);
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>FlexBox</title>
+    <style>
+        .container{
+            border: 1px solid black;
+            height: 300px;
+            display: flex; 
+            flex-direction: column-reverse;
+            flex-flow: wrap ;
+             justify-content: flex-start;
+            justify-content: center;
+            justify-content: flex-end;
+            justify-content: space-evenly;
+            justify-content: space-around;
+            justify-content: space-between;
+            align-items: center;
+            align-items: flex-end;
+            align-items: start;
+            align-items: baseline;
+            align-items: stretch;  
+
+            gap: 10px;
+            align-content: center;
+            align-content: flex-end;
+            align-content: end;
+            align-content: baseline;
+            align-content: space-around;
+            align-content: normal;  
+            
+        
+        }
+        .box{
+            
+            border: 2px solid red;
+            height: 100px;
+            background-color: aqua;
+            width: 100px; 
+        }
+    </style>
+</head>
+<body>
+   <div class="container">
+    <div class="box">box,1</div>
+    <div class="box">box,2</div>
+    <div class="box">box,3</div>
+    <div class="box">box,4</div>
+   </div>
+</body>
+</html>
