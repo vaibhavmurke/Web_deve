@@ -1,0 +1,40 @@
+.div1{
+    border: 1px solid black;
+    text-align: center;
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+/* 
+    background-image: linear-gradient(to top,green,red);
+    background-image: linear-gradient(to bottom ,red,green);
+    background-image: linear-gradient(to top right,green,red);
+    background-image: linear-gradient(to top left,blue,white ); */
+    background-image: repeating-linear-gradient(-45deg,green,red,white);
+}
+.div2{
+     border: 1px solid black;
+    text-align: center;
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+
+    background-image: radial-gradient(green 10%,red 20%);
+    background-image: radial-gradient(closest-side at 50%,red,green);
+    background-image: linear-gradient(farthest-side at 50%,green,red);
+    background-image: radial-gradient( closest-corner,blue,white );
+    background-image: repeating-radial-gradient( circle,green,red,white);
+    background-image: linear-gradient(farthest-corner at 50%,green,red);
+}
+.div3{
+      border: 1px solid black;
+    text-align: center;
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    
+    background-image: conic-gradient(from 45deg,red,green);
+    background-image: conic-gradient(rgb(123,255,0)10%,rgb(125,244,212)10%);
+}
